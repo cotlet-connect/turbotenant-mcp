@@ -113,6 +113,72 @@ python3 turbotenant_agent.py tools     # list Cotlet.dev tools
 python3 turbotenant_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in TurboTenant
+
+These are real jobs TurboTenant users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in TurboTenant account.
+
+### Rent and late payments
+
+#### Can AI list who has not paid rent in TurboTenant, with the late fees, and draft a polite reminder to each tenant?
+
+Yes. With Cotlet, ChatGPT or Claude reads Payments and Charges in your signed-in TurboTenant account, lists each lease with unpaid rent, the amount and the late fee, and drafts a short reminder per tenant. It never moves money. Nothing is sent until you say yes.
+
+Ask your agent: "On the 3rd, list every TurboTenant lease with unpaid rent, the amount and late fees, and draft a polite reminder to each tenant. Send nothing yet."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it on the 3rd of each month from n8n, Make or Zapier to get the list by email or text.
+
+#### Can TurboTenant automate late fees and reminders, and can AI cover what it does not?
+
+Partly. TurboTenant can run automatic rent payments and late fees on its own, so set those up first. With Cotlet, your agent reads Charges to see which leases are still behind or missed a late fee and drafts a reminder for each tenant. Nothing is sent until you say yes.
+
+Ask your agent: "Read my TurboTenant charges, list leases still behind or with no late fee added, and draft a reminder for each tenant. Send nothing yet."
+
+### Maintenance requests
+
+#### Can ChatGPT or Claude sort my open TurboTenant maintenance requests by property and urgency and draft a reply to each tenant?
+
+Yes. With Cotlet, your agent opens the Maintenance page in your signed-in TurboTenant account, lists open requests by property, age and urgency and drafts a reply for each tenant. Nothing is sent until you say yes.
+
+Ask your agent: "List my open TurboTenant maintenance requests by property and urgency, and draft a reply to each tenant. Send nothing yet."
+
+As an API endpoint: Yes. Save the request list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to post open repairs into a sheet for your handyman.
+
+### Leads and applications
+
+#### Can AI answer my TurboTenant leads and schedule showings?
+
+Yes. With Cotlet, your agent reads new leads on your listing in TurboTenant, sorts them by their pre-screener answers and drafts a reply with showing times you give it. Nothing is sent and no showing is booked until you say yes.
+
+Ask your agent: "Show this week's new TurboTenant leads, sort by pre-screener answers and draft a reply to each with showing times on Saturday morning."
+
+As an API endpoint: Yes. Save the new-lead list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the leads with their pre-screener answers.
+
+#### Can ChatGPT or Claude review my TurboTenant rental applications side by side?
+
+Yes. With Cotlet, your agent opens each application and screening report in your signed-in TurboTenant account and lays out income, rental history and screening side by side, with what is missing for each applicant. It only reads. The decision stays with you.
+
+Ask your agent: "Compare this week's TurboTenant rental applications on income, rental history and screening, and list what is missing for each applicant."
+
+### Leases and renewals
+
+#### Can AI tell me which TurboTenant leases end soon and draft a renewal offer for each?
+
+Yes. With Cotlet, your agent reads the Leases page in your signed-in TurboTenant account, lists leases ending in the next 60 days with the current rent and drafts a renewal offer for each at the new rent you give it. Nothing is sent until you say yes.
+
+Ask your agent: "Which TurboTenant leases end in the next 60 days? Draft a renewal offer for each at current rent plus 3 percent. Send nothing yet."
+
+As an API endpoint: Yes. Save the lease list as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier to get the leases ending soon.
+
+### Reports and exports
+
+#### How do I export my rent roll and tax packet from TurboTenant and get totals per property into a sheet?
+
+Yes. TurboTenant exports the rent roll and a tax packet from Insights, Reports, and rent payments from Payments, Charges, as files you download by hand. With Cotlet, your agent runs the exports and puts totals per property in your Google Sheet. Nothing is added until you say yes.
+
+Ask your agent: "Export the TurboTenant rent roll and last year's tax packet and put totals per property in a sheet with rent collected and open balance."
+
+As an API endpoint: Yes. Save the rent roll read as an endpoint in Cotlet and call it every month from n8n, Make or Zapier to copy the rows into QuickBooks or a sheet, since TurboTenant has no public API.
+
 ## Questions from TurboTenant users
 
 **Does TurboTenant have an API?**
