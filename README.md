@@ -129,7 +129,7 @@ As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it
 
 #### Can TurboTenant automate late fees and reminders, and can AI cover what it does not?
 
-Partly. TurboTenant can run automatic rent payments and late fees on its own, so set those up first. With Cotlet, your agent reads Charges to see which leases are still behind or missed a late fee and drafts a reminder for each tenant. Nothing is sent until you say yes.
+Yes. TurboTenant can run automatic rent payments and late fees on its own, so set those up first. With Cotlet, an automation checks Charges every day in the cloud, adds missed late fees and sends each tenant a reminder. Nothing is sent or added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read my TurboTenant charges, list leases still behind or with no late fee added, and draft a reminder for each tenant. Send nothing yet."
 
